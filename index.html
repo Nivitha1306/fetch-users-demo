@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Users Directory — Task 7</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1>Users Directory</h1>
+
+      <div class="actions">
+        <input type="text" id="searchInput" placeholder="Search..." />
+        <select id="sortSelect">
+          <option value="">Sort</option>
+          <option value="name">Name (A-Z)</option>
+          <option value="city">City (A-Z)</option>
+        </select>
+        <button id="themeToggle" class="btn">🌙</button>
+        <span id="netStatus" class="badge">Checking...</span>
+        <button id="reloadBtn" class="btn">↻</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="status" class="status" aria-live="polite"></section>
+    <div class="loader" id="loader"></div>
+    <section id="users" class="grid" aria-busy="true"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2025 Users Directory — API demo</div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
